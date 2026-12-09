@@ -1,20 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Github By Micky 😉</title>
 </head>
+
 <body>
-    <div style="text-align:center">
-    <form action="/action_page.php">
-    <label for="fname">First name:</label><br>
-    <input type="text" id="fname" name="fname" value="John"><br>
-    <label for="lname">Last name:</label><br>
-    <input type="text" id="lname" name="lname" value="Doe"><br><br>
-    <input type="submit" value="Submit">
-    <input type="password" id="password" name="" value="password">
-    </div>
-</form> 
+    <center>
+        <h1>Sign up for GitHub</h1>
+        <form>
+            <fieldset>
+                    <input type="button" value="Continue with Google" style="font-size: large;"></input>
+                    <input type="button" value="Continue with Apple" style="font-size: large;"></intput>
+            </fieldset>
+            <fieldset>
+                <legend>Form</legend>
+                <p><label for="Email">Email:</label></p>
+                <input type="text" id="Email" placeholder="Email" required>
+                <p><label for="password">Password:</label></p>
+                <input type="password" id="password" placeholder="Password" required pattern="[a-zA-Z0-9_]{8,15}">
+                <p><small>Password should be at least 15 characters OR at least 8 characters including a number and a
+                        lowercase letter.</small></p>
+                <p><label for="Username">Username:</label>
+                </p>
+                <input type="text" id="Username" placeholder="Username" required pattern="[a-zA-Z0-9_]+">
+                <p><small>Username may only contain alphanumeric characters or single hyphens, and cannot begin or end
+                        with a hyphen.</small></p>
+                <p><label for="country">Country:</label></p>
+                <select name="country" id="country" required>
+                    <option value="">Select a country</option>
+                    <option value="Thailand">Thailand</option>
+                    <option value="United States">United States</option>
+                    <option value="Canada">Canada</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="Australia">Australia</option>
+                    <option value="Germany">Germany</option>
+                    <option value="France">France</option>
+                    <option value="Japan">Japan</option>
+                    <option value="China">China</option>
+                    <option value="India">India</option>
+                    <option value="Brazil">Brazil</option>
+                </select>
+                </input>
+                <p><input type="checkbox" id="Email preferences">
+                    <label for="Email preferences">Receive occasional product updates and announcements</label>
+                </p>
+                <p><input type="submit" value="Register" style="font-size: large;"></p>
+            </fieldset>
+        </form>
+    </center>
 </body>
+
 </html>
