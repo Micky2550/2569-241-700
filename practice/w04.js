@@ -15,12 +15,12 @@ console.log(typeof [85, 72 , 91])
 console.log(typeof nothing)
 
 //------ W04-P2: operator และข้อความ --------//
-const a = 12 
+const a = 12
 const b = 5
-console.log(a + b,a - b, a * b , a / b, a % b)
+console.log(a + b, a - b, a * b, a / b, a % b)
 console.log(2 + 3 * 4)
 console.log((2 + 3) * 4)
-console.log(2* (12 - 5 )/2)
+console.log(2 * (12 - 5) / 2)
 
 const first = 'mike'
 const last = 'test'
@@ -38,12 +38,12 @@ console.log(5 == '5', 5 === '5')
 const age = 20
 const hasCard = false
 console.log(age >= 18 && hasCard, age >= 18 || hasCard, !hasCard)
-const nickname = ' '
+const nickname = ''
 if (!nickname) {
     console.log('ยังไม่ได้ใส่ชื่อเล่นครับ')
 }
 
-const calculatGrade = (point) => {
+const calculateGrade = (point) => {
     if (point >= 90 ) {
         return 'A'
     } else if (point >= 80){
@@ -58,7 +58,7 @@ const calculatGrade = (point) => {
 }
 console.log(95, calculateGrade(95))
 console.log(80, calculateGrade(80))
-console.log(79, calculateGarde(79))
+console.log(79, calculateGrade(79))
 console.log(60, calculateGrade(60))
 console.log(59, calculateGrade(59))
 
